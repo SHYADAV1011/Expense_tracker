@@ -1,0 +1,4 @@
+sales_system
+*.o
+*.out
+*.exe
